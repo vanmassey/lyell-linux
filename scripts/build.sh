@@ -20,6 +20,11 @@ lb config \
   --distribution "$suite" \
   --architectures amd64 \
   --binary-images iso-hybrid \
+  --mirror-bootstrap https://deb.debian.org/debian/ \
+  --mirror-chroot https://deb.debian.org/debian/ \
+  --mirror-chroot-security https://security.debian.org/debian-security/ \
+  --mirror-binary https://deb.debian.org/debian/ \
+  --mirror-binary-security https://security.debian.org/debian-security/ \
   --archive-areas "main contrib non-free-firmware" \
   --debian-installer live \
   --bootappend-live "boot=live components quiet splash" \

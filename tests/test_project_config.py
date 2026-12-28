@@ -14,6 +14,8 @@ class ProjectConfigTests(unittest.TestCase):
             '--distribution "$suite"',
             "--architectures amd64",
             "--binary-images iso-hybrid",
+            "--mirror-bootstrap https://deb.debian.org/debian/",
+            "--mirror-chroot https://deb.debian.org/debian/",
             "--debian-installer live",
             '--iso-application "Lyell Linux"',
         ):
