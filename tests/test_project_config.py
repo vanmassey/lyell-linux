@@ -20,6 +20,7 @@ class ProjectConfigTests(unittest.TestCase):
             "--mirror-bootstrap https://deb.debian.org/debian/",
             "--mirror-chroot https://deb.debian.org/debian/",
             "--security false",
+            "--firmware-chroot false",
             "--debian-installer live",
             '--iso-application "Lyell Linux"',
         ):
