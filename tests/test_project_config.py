@@ -22,6 +22,7 @@ class ProjectConfigTests(unittest.TestCase):
             "--mirror-chroot https://deb.debian.org/debian/",
             "--security false",
             "--firmware-chroot false",
+            "--firmware-binary false",
             "--debian-installer live",
             '--iso-application "Lyell Linux"',
         ):

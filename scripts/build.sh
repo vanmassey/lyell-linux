@@ -32,6 +32,7 @@ lb config \
   --security false \
   --archive-areas "main contrib non-free-firmware" \
   --firmware-chroot false \
+  --firmware-binary false \
   --debian-installer live \
   --bootappend-live "boot=live components quiet splash" \
   --iso-application "Lyell Linux" \
