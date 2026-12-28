@@ -17,6 +17,7 @@ fi
 suite="${LYELL_SUITE:-trixie}"
 
 lb config \
+  --mode debian \
   --distribution "$suite" \
   --architectures amd64 \
   --linux-packages linux-image \
