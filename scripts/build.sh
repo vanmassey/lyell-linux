@@ -19,6 +19,8 @@ suite="${LYELL_SUITE:-trixie}"
 lb config \
   --distribution "$suite" \
   --architectures amd64 \
+  --linux-packages linux-image \
+  --linux-flavours amd64 \
   --binary-images iso-hybrid \
   --mirror-bootstrap https://deb.debian.org/debian/ \
   --mirror-chroot https://deb.debian.org/debian/ \
