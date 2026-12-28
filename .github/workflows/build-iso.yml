@@ -1,0 +1,31 @@
+name: Build Lyell ISO
+
+on:
+  workflow_dispatch:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: read
+
+jobs:
+  build-iso:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install live-build
+        run: |
+          sudo apt-get update
+          sudo apt-get install --yes live-build
+      - name: Build live image
+        run: sudo bash ./scripts/build.sh
+      - name: Upload ISO artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: lyell-linux-amd64-iso
+          path: "*.iso"
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 14

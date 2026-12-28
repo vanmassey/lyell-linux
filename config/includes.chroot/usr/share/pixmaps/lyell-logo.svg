@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+  <title id="title">Lyell Linux mark</title>
+  <desc id="desc">A teal mountain peak above a dark blue valley, framed by a warm sunrise.</desc>
+  <rect width="256" height="256" rx="56" fill="#102a43"/>
+  <circle cx="174" cy="82" r="31" fill="#f4b860"/>
+  <path d="M35 190 101 83l36 58 20-31 64 80Z" fill="#39b6a5"/>
+  <path d="m82 190 55-88 84 88Z" fill="#d9f0eb"/>
+  <path d="m101 83 22 35-18-8-12 19-13-21Z" fill="#f5fbfa"/>
+  <path d="m137 102 17 8-11 17-11-8-13 18-12-19Z" fill="#fff"/>
+  <path d="M35 190h186v15H35z" fill="#f4b860"/>
+</svg>
