@@ -28,6 +28,7 @@ lb config \
   --mirror-chroot-security https://security.debian.org/debian-security/ \
   --mirror-binary https://deb.debian.org/debian/ \
   --mirror-binary-security https://security.debian.org/debian-security/ \
+  --security false \
   --archive-areas "main contrib non-free-firmware" \
   --debian-installer live \
   --bootappend-live "boot=live components quiet splash" \

@@ -19,6 +19,7 @@ class ProjectConfigTests(unittest.TestCase):
             "--binary-images iso-hybrid",
             "--mirror-bootstrap https://deb.debian.org/debian/",
             "--mirror-chroot https://deb.debian.org/debian/",
+            "--security false",
             "--debian-installer live",
             '--iso-application "Lyell Linux"',
         ):
@@ -37,6 +38,12 @@ class ProjectConfigTests(unittest.TestCase):
         self.assertIn("lightdm", packages)
         self.assertIn("firefox-esr", packages)
         self.assertIn("debian-installer-launcher", packages)
+
+    def test_custom_security_archive_uses_current_trixie_suite(self):
+        archive = (ROOT / "config/archives/lyell-security.list.chroot").read_text(
+            encoding="utf-8"
+        )
+        self.assertIn("trixie-security", archive)
 
     def test_logo_is_valid_svg_with_lyell_identity(self):
         logo = ROOT / "assets/lyell-logo.svg"
