@@ -14,8 +14,10 @@ if ! command -v lb >/dev/null 2>&1; then
   exit 1
 fi
 
+suite="${LYELL_SUITE:-trixie}"
+
 lb config \
-  --distribution stable \
+  --distribution "$suite" \
   --architectures amd64 \
   --binary-images iso-hybrid \
   --archive-areas "main contrib non-free-firmware" \

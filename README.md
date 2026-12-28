@@ -1,6 +1,6 @@
 # Lyell Linux
 
-Lyell Linux is a Debian Stable live image with the MATE desktop, sensible everyday applications, and a quiet, recognizable identity. It aims to make a conventional Linux desktop easy to install and maintain.
+Lyell Linux is a Debian Stable (Trixie) live image with the MATE desktop, sensible everyday applications, and a quiet, recognizable identity. It aims to make a conventional Linux desktop easy to install and maintain.
 
 ## Quick start
 
@@ -21,7 +21,7 @@ To check project configuration without building an ISO:
 python3 -m unittest discover -s tests -v
 ```
 
-To build on a hosted Linux runner, open the repository's **Actions → Build Lyell ISO → Run workflow**. The resulting ISO is attached as a downloadable artifact for 14 days. Pushing a version tag such as `v0.1.0` also starts an ISO build.
+To build on a hosted Linux runner, open the repository's **Actions → Build Lyell ISO → Run workflow**. The resulting ISO is attached as a downloadable artifact for 14 days. Pushing a version tag such as `v0.1.0` also starts an ISO build. The build script defaults to Trixie; set `LYELL_SUITE` to select another Debian suite.
 
 ## What is included
 

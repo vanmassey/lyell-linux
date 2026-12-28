@@ -11,7 +11,7 @@ class ProjectConfigTests(unittest.TestCase):
     def test_build_config_targets_debian_stable_amd64_and_live_installer(self):
         script = (ROOT / "scripts/build.sh").read_text(encoding="utf-8")
         for option in (
-            "--distribution stable",
+            '--distribution "$suite"',
             "--architectures amd64",
             "--binary-images iso-hybrid",
             "--debian-installer live",
