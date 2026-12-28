@@ -16,6 +16,7 @@ class ProjectConfigTests(unittest.TestCase):
             "--architectures amd64",
             "--linux-packages linux-image",
             "--linux-flavours amd64",
+            "--initsystem systemd",
             "--binary-images iso-hybrid",
             "--mirror-bootstrap https://deb.debian.org/debian/",
             "--mirror-chroot https://deb.debian.org/debian/",
